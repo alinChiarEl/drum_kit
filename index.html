@@ -7,16 +7,6 @@
 
     <script src="drum_kit.js" defer></script>
     <link rel="stylesheet" href="drum_kit.css" />
-    <script defer>
-      document.addEventListener("DOMContentLoaded", () => {
-        async function init() {
-          fetch("/partials/menu.html")
-            .then((r) => r.text())
-            .then((html) => (document.getElementById("menu").innerHTML = html));
-        }
-        init();
-      });
-    </script>
   </head>
   <body
     class="bg-gray-100 p-8"
